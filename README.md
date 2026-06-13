@@ -64,19 +64,3 @@ Swap `RUBRIC-hero.md` for your own definition of "world-class." A verdict looks 
   ]
 }
 ```
-
-## Judged live
-
-The same hero, before and after the judge's notes drove the fixes:
-
-**Before** — an early pass the judge failed (fingertips overlapping, particles over the headline, flat neon glow):
-
-![Before, flagged by the judge](assets/before.png)
-
-**After** — `89/100` PASS, once `top_fix` notes drove the changes:
-
-![After, 89 out of 100 PASS](assets/after.png)
-
-## License
-
-MIT. See [LICENSE](LICENSE).
